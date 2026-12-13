@@ -1,5 +1,5 @@
-:HL["/preview-arc-tmp/_next/static/chunks/106zx1x5z-aed.css","style"]
-:HL["/preview-arc-tmp/_next/static/chunks/0fakss8v7l59p.css","style"]
+:HL["https://cdn.jsdelivr.net/gh/kindalgo/preview-arc-tmp@cdn/_next/static/chunks/106zx1x5z-aed.css","style"]
+:HL["https://cdn.jsdelivr.net/gh/kindalgo/preview-arc-tmp@cdn/_next/static/chunks/0fakss8v7l59p.css","style"]
 :HL["https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Manrope:wght@400..800&family=Sora:wght@400;500;600;700&display=swap","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":{"n":"slug","t":"c","k":"en/about","s":[]},"h":96,"c":"$Q2"}]]
